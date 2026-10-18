@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Licensed under the Apache License 2.0 (`Apache-2.0`); it was MIT.
+
 ### Added
 
 - Initial project scaffold: `mix.exs` (app `:scry_test_graph`, `{:scry_core, path: "../scry_core"}`/`{:scry_graph, path: "../scry_graph"}` real, unscoped dependencies until both are published to Hex), `.credo.exs`/`.formatter.exs`/`.tool-versions`, `AGENTS.md`/`CLAUDE.md`.
